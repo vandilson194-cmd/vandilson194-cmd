@@ -13,7 +13,8 @@ Moro em **Lauro de Freitas / Salvador – BA** e busco minha primeira oportunida
 
 ## 🎮 O que me interessa
 
-- Desenvolvimento **back-end** e **full stack**
+- Desenvolvimento **back-end** com **Java**
+- Desenvolvimento **full stack** e **web** com **JavaScript** (front-end e back-end)
 - **Jogos**: como eles funcionam por dentro, e engenharia reversa para fins de estudo em jogos single-player
 - **Automação** com Python
 
