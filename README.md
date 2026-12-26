@@ -25,4 +25,4 @@ Moro em **Lauro de Freitas / Salvador – BA** e busco minha primeira oportunida
 
 ## 📫 Contato
 
-- LinkedIn: *(em breve)*
+- LinkedIn: [linkedin.com/in/vandilson-lima-9849ab349](https://www.linkedin.com/in/vandilson-lima-9849ab349/)
